@@ -64,7 +64,7 @@ class WidgetItemView @JvmOverloads constructor(
 
     init {
         setWillNotDraw(false)
-        trendItemView = PolylineAndHistogramView(getContext())
+        trendItemView = PolylineAndHistogramView(getContext(), hasTopPolylineLabel = true)
         addView(trendItemView)
         mTitleTextPaint = Paint().apply {
             isAntiAlias = true
